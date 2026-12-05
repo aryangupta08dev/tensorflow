@@ -12,10 +12,16 @@
     "notes": "Specific TensorFlow versions can be found in the \"Versions\" list on the right side of this page.<br>See the full list of authors <a href=\"https://github.com/tensorflow/tensorflow/graphs/contributors\">on GitHub</a>."
 }
 
-
 {
-  "name": "Aryan",
-  "age": 19,
-  "language": ["Java", "mern", "python"],
-  "isStudent": true
+    "description": "TensorFlow is an open-source machine learning platform used to develop, train, and deploy machine learning and deep learning models.",
+    "license": "Apache-2.0",
+    "title": "TensorFlow",
+    "upload_type": "software",
+    "creators": [
+        {
+            "name": "TensorFlow Developers"
+        }
+    ],
+    "access_right": "open",
+    "notes": "TensorFlow provides tools, libraries, tutorials, and resources for building machine learning applications. It supports researchers and developers in creating and deploying AI-powered solutions."
 }
